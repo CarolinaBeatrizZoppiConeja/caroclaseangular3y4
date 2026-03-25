@@ -1,0 +1,27 @@
+<h2>add-tarea works!</h2>
+<section>
+<fieldset>
+
+    <form [formGroup]="formulario" (ngSubmit)="addTarea()">
+    <legend>alta tarea</legend>
+   <!--  <label for="">id:</label>
+    <input type="" formControlName="id" />
+    @if(formulario.controls['id'].getError('required')){
+    <div class="error">
+        campo requerido
+        
+    </div>
+    } -->
+    <br>
+    <label for="">Tarea:</label>
+    <input type="text" formControlName="nombre" />
+    @if(formulario.controls['nombre'].getError('required') && formulario.controls['nombre'].touched){
+    <div class="error" >campo requerido </div>}
+     @if(formulario.controls['nombre'].getError('minlength') && formulario.controls['nombre'].touched){
+    <div class="error">tiene que tener un minimo de tres letras </div>}
+     
+    <button>agregar</button>
+    
+ </form>
+</fieldset>
+</section>

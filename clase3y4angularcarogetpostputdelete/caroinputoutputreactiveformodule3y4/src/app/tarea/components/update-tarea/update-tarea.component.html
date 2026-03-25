@@ -1,0 +1,13 @@
+<h3>update-tarea works!</h3>
+<fieldset>
+    <legend>modificando la tarea</legend>
+        <form [formGroup]="formulario" (ng submit)="update()">
+
+            <label for="">id:</label>
+            <input type="number" id="id" formControlName="id"><br>
+            <label for="">nombre de la tarea:</label>
+            <input type="text" id="nombre" formControlName="nombre">
+            <button>update</button>
+        </form>
+    
+</fieldset>

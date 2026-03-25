@@ -1,0 +1,10 @@
+<p>list-tarea works!</p>
+<app-add-tarea (emitirTarea)="recibirTareaHijo($event)"></app-add-tarea>
+<section>
+<ul> 
+    @for (tarea of listaTarea; track $index) {
+       <li>{{tarea.id}}  {{tarea.nombre}}
+       <a href="" (click)="delete(tarea.id)">eliminar</a>-<a [routerLink]="['app-update-tarea',tarea.id]">actualizar </a></li>
+    }
+</ul>
+</section>
